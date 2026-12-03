@@ -1,0 +1,15 @@
+{
+  "name": "indicadores-pc392",
+  "label": "Indicadores PC 392",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.21.0",
+  "author": "Effico Saneamento",
+  "description": "Indicadores do PC 392: comparativo mensal (apontados × validados / OS abertas / reparados) e ruas com mais vazamentos com a lista de vazamentos. Respeita os filtros do app.",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "dependency": ["jimu-arcgis"],
+  "defaultSize": { "width": 1200, "height": 800 },
+  "translatedLocales": ["en"],
+  "properties": { "hasSettingPage": false }
+}

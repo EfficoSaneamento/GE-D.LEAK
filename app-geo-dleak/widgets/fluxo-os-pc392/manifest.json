@@ -1,0 +1,15 @@
+{
+  "name": "fluxo-os-pc392",
+  "label": "Fluxo de OS PC 392",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.21.0",
+  "author": "Effico Saneamento",
+  "description": "Fluxo de OS em 4 etapas (Sem OS, Com OS em validação, Reabertura, Confirmados): registrar OS, validar e devolver.",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "dependency": ["jimu-arcgis"],
+  "defaultSize": { "width": 1400, "height": 800 },
+  "translatedLocales": ["en"],
+  "properties": { "hasSettingPage": false }
+}
