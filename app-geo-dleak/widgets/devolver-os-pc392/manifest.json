@@ -1,0 +1,15 @@
+{
+  "name": "devolver-os-pc392",
+  "label": "Devolver OS PC 392",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.21.0",
+  "author": "Effico Saneamento",
+  "description": "Botão para devolver o vazamento selecionado para nova OS, com motivo obrigatório (grava status_os = devolvida e motivo_devolucao).",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "dependency": ["jimu-arcgis"],
+  "defaultSize": { "width": 600, "height": 120 },
+  "translatedLocales": ["en"],
+  "properties": { "hasSettingPage": false }
+}

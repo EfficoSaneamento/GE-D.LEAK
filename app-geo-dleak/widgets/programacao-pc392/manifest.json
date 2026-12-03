@@ -1,0 +1,15 @@
+{
+  "name": "programacao-pc392",
+  "label": "Programação PC 392",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.21.0",
+  "author": "Effico Saneamento",
+  "description": "Programação semanal das equipes (substitui o Workforce), com programado × realizado a partir dos relatórios.",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "dependency": ["jimu-arcgis"],
+  "defaultSize": { "width": 1200, "height": 700 },
+  "translatedLocales": ["en"],
+  "properties": { "hasSettingPage": false }
+}

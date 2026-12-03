@@ -1,0 +1,15 @@
+{
+  "name": "filtro-pc392",
+  "label": "Filtro geral PC 392",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.21.0",
+  "author": "Effico Saneamento",
+  "description": "Filtro do cabeçalho: período, tipo de vazamento e regional, aplicado a todas as camadas e data views do app.",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "dependency": ["jimu-arcgis"],
+  "defaultSize": { "width": 900, "height": 36 },
+  "translatedLocales": ["en"],
+  "properties": { "hasSettingPage": false }
+}

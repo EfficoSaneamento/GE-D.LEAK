@@ -1,0 +1,15 @@
+{
+  "name": "pendencias-pc392",
+  "label": "Pendências PC 392",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.21.0",
+  "author": "Effico Saneamento",
+  "description": "Cartões clicáveis com o que precisa de ação (aguardando OS, validação, devolvidos, programação do dia).",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "dependency": ["jimu-arcgis"],
+  "defaultSize": { "width": 320, "height": 420 },
+  "translatedLocales": ["en"],
+  "properties": { "hasSettingPage": false }
+}

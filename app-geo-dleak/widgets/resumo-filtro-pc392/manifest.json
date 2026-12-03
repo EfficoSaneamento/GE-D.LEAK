@@ -1,0 +1,15 @@
+{
+  "name": "resumo-filtro-pc392",
+  "label": "Resumo do filtro PC 392",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.21.0",
+  "author": "Effico Saneamento",
+  "description": "Mostra, em texto, o filtro do cabeçalho que está valendo na camada OCORRÊNCIAS.",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "dependency": ["jimu-arcgis"],
+  "defaultSize": { "width": 400, "height": 36 },
+  "translatedLocales": ["en"],
+  "properties": { "hasSettingPage": false }
+}

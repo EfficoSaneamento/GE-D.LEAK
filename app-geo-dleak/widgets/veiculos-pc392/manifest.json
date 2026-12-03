@@ -1,0 +1,15 @@
+{
+  "name": "veiculos-pc392",
+  "label": "Veículos PC 392 (Contele)",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.21.0",
+  "author": "Effico Saneamento",
+  "description": "Monitoramento dos veículos das equipes (Contele Fleet): carrinho no mapa, situação, motorista e trajeto do dia.",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "dependency": ["jimu-arcgis"],
+  "defaultSize": { "width": 1400, "height": 800 },
+  "translatedLocales": ["en"],
+  "properties": { "hasSettingPage": false }
+}

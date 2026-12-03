@@ -1,0 +1,15 @@
+{
+  "name": "assertividade-pc392",
+  "label": "Confirmados e assertividade PC 392",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.21.0",
+  "author": "Effico Saneamento",
+  "description": "Cartão com os vazamentos confirmados pelo cliente e a taxa de assertividade (confirmados ÷ apontados).",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "dependency": ["jimu-arcgis"],
+  "defaultSize": { "width": 300, "height": 110 },
+  "translatedLocales": ["en"],
+  "properties": { "hasSettingPage": false }
+}

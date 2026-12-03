@@ -1,0 +1,20 @@
+# dados da operação: nunca vão para o Git
+*.xlsx
+*.xls
+*.csv
+*.gpkg
+backup_*
+log_gravacao_*
+relatorio_*
+previsto.json
+camada.json
+validacao.json
+# ambiente
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Bonificação tem nomes de funcionários e regras de valores: só entra quando o repositório for PRIVADO
+widgets/bonificacao-pc392/
